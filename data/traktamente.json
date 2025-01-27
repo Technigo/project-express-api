@@ -1,0 +1,2186 @@
+[
+  {
+    "country or territory": "Albania",
+    "standard amount": "322",
+    "year": "2024",
+    "code": "AL"
+  },
+  {
+    "country or territory": "Algeria",
+    "standard amount": "388",
+    "year": "2024",
+    "code": "DZ"
+  },
+  {
+    "country or territory": "Angola",
+    "standard amount": "530",
+    "year": "2024",
+    "code": "AO"
+  },
+  {
+    "country or territory": "Antigua and Barbuda",
+    "standard amount": "834",
+    "year": "2024",
+    "code": "AG"
+  },
+  {
+    "country or territory": "Argentina",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "AR"
+  },
+  {
+    "country or territory": "Armenien",
+    "standard amount": "557",
+    "year": "2024",
+    "code": "AM"
+  },
+  {
+    "country or territory": "Australia",
+    "standard amount": "817",
+    "year": "2024",
+    "code": "AU"
+  },
+  {
+    "country or territory": "Azerbaijan",
+    "standard amount": "471",
+    "year": "2024",
+    "code": "AZ"
+  },
+  {
+    "country or territory": "Bahamas",
+    "standard amount": "1267",
+    "year": "2024",
+    "code": "BS"
+  },
+  {
+    "country or territory": "Bahrain",
+    "standard amount": "994",
+    "year": "2024",
+    "code": "BH"
+  },
+  {
+    "country or territory": "Bangladesh",
+    "standard amount": "499",
+    "year": "2024",
+    "code": "BD"
+  },
+  {
+    "country or territory": "Barbados",
+    "standard amount": "1125",
+    "year": "2024",
+    "code": "BB"
+  },
+  {
+    "country or territory": "Belarus",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "BY"
+  },
+  {
+    "country or territory": "Belgium",
+    "standard amount": "894",
+    "year": "2024",
+    "code": "BE"
+  },
+  {
+    "country or territory": "Belize",
+    "standard amount": "681",
+    "year": "2024",
+    "code": "BZ"
+  },
+  {
+    "country or territory": "Benin",
+    "standard amount": "600",
+    "year": "2024",
+    "code": "BJ"
+  },
+  {
+    "country or territory": "Bolivia",
+    "standard amount": "432",
+    "year": "2024",
+    "code": "BO"
+  },
+  {
+    "country or territory": "Bosnia and Herzegovina",
+    "standard amount": "377",
+    "year": "2024",
+    "code": "BA"
+  },
+  {
+    "country or territory": "Botswana",
+    "standard amount": "407",
+    "year": "2024",
+    "code": "BW"
+  },
+  {
+    "country or territory": "Brazil",
+    "standard amount": "505",
+    "year": "2024",
+    "code": "BR"
+  },
+  {
+    "country or territory": "Brunei Darussalam",
+    "standard amount": "551",
+    "year": "2024",
+    "code": "BN"
+  },
+  {
+    "country or territory": "Bulgaria",
+    "standard amount": "431",
+    "year": "2024",
+    "code": "BG"
+  },
+  {
+    "country or territory": "Burkina Faso",
+    "standard amount": "478",
+    "year": "2024",
+    "code": "BF"
+  },
+  {
+    "country or territory": "Burma",
+    "standard amount": "290",
+    "year": "2024",
+    "code": ""
+  },
+  {
+    "country or territory": "Central African Republic",
+    "standard amount": "501",
+    "year": "2024",
+    "code": "CF"
+  },
+  {
+    "country or territory": "Chile",
+    "standard amount": "575",
+    "year": "2024",
+    "code": "CL"
+  },
+  {
+    "country or territory": "Colombia",
+    "standard amount": "343",
+    "year": "2024",
+    "code": "CO"
+  },
+  {
+    "country or territory": "Costa Rica",
+    "standard amount": "772",
+    "year": "2024",
+    "code": "CR"
+  },
+  {
+    "country or territory": "Cyprus",
+    "standard amount": "682",
+    "year": "2024",
+    "code": "CY"
+  },
+  {
+    "country or territory": "Denmark",
+    "standard amount": "1274",
+    "year": "2024",
+    "code": "DK"
+  },
+  {
+    "country or territory": "Djibouti",
+    "standard amount": "697",
+    "year": "2024",
+    "code": "DJ"
+  },
+  {
+    "country or territory": "Ecuador",
+    "standard amount": "703",
+    "year": "2024",
+    "code": "EC"
+  },
+  {
+    "country or territory": "Egypt",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "EG"
+  },
+  {
+    "country or territory": "Ivory Coast (Côte d’Ivoire)",
+    "standard amount": "766",
+    "year": "2024",
+    "code": "CI"
+  },
+  {
+    "country or territory": "El Salvador",
+    "standard amount": "574",
+    "year": "2024",
+    "code": "SV"
+  },
+  {
+    "country or territory": "Eritrea",
+    "standard amount": "504",
+    "year": "2024",
+    "code": "ER"
+  },
+  {
+    "country or territory": "Estonia",
+    "standard amount": "611",
+    "year": "2024",
+    "code": "EE"
+  },
+  {
+    "country or territory": "Eswatini",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "SZ"
+  },
+  {
+    "country or territory": "Ethiopia",
+    "standard amount": "310",
+    "year": "2024",
+    "code": "ET"
+  },
+  {
+    "country or territory": "Philippines",
+    "standard amount": "563",
+    "year": "2024",
+    "code": "PH"
+  },
+  {
+    "country or territory": "Finland",
+    "standard amount": "948",
+    "year": "2024",
+    "code": "FI"
+  },
+  {
+    "country or territory": "France",
+    "standard amount": "935",
+    "year": "2024",
+    "code": "FR"
+  },
+  {
+    "country or territory": "United Arab Emirates (UAE)",
+    "standard amount": "1060",
+    "year": "2024",
+    "code": "AE"
+  },
+  {
+    "country or territory": "Gabon",
+    "standard amount": "731",
+    "year": "2024",
+    "code": "GA"
+  },
+  {
+    "country or territory": "Gambia",
+    "standard amount": "321",
+    "year": "2024",
+    "code": "GM"
+  },
+  {
+    "country or territory": "Georgia",
+    "standard amount": "381",
+    "year": "2024",
+    "code": "GE"
+  },
+  {
+    "country or territory": "Ghana",
+    "standard amount": "514",
+    "year": "2024",
+    "code": "GH"
+  },
+  {
+    "country or territory": "Greece",
+    "standard amount": "728",
+    "year": "2024",
+    "code": "GR"
+  },
+  {
+    "country or territory": "Grenada",
+    "standard amount": "706",
+    "year": "2024",
+    "code": "GD"
+  },
+  {
+    "country or territory": "Greenland",
+    "standard amount": "1274",
+    "year": "2024",
+    "code": "GL"
+  },
+  {
+    "country or territory": "Guinea",
+    "standard amount": "683",
+    "year": "2024",
+    "code": "GN"
+  },
+  {
+    "country or territory": "Guyana",
+    "standard amount": "653",
+    "year": "2024",
+    "code": "GY"
+  },
+  {
+    "country or territory": "Haiti",
+    "standard amount": "789",
+    "year": "2024",
+    "code": "HT"
+  },
+  {
+    "country or territory": "Honduras",
+    "standard amount": "530",
+    "year": "2024",
+    "code": "HN"
+  },
+  {
+    "country or territory": "Hong Kong",
+    "standard amount": "688",
+    "year": "2024",
+    "code": "HK"
+  },
+  {
+    "country or territory": "India",
+    "standard amount": "377",
+    "year": "2024",
+    "code": "IN"
+  },
+  {
+    "country or territory": "Indonesia",
+    "standard amount": "488",
+    "year": "2024",
+    "code": "ID"
+  },
+  {
+    "country or territory": "Iraq",
+    "standard amount": "730",
+    "year": "2024",
+    "code": "IQ"
+  },
+  {
+    "country or territory": "Ireland",
+    "standard amount": "1011",
+    "year": "2024",
+    "code": "IE"
+  },
+  {
+    "country or territory": "Iceland",
+    "standard amount": "1064",
+    "year": "2024",
+    "code": "IS"
+  },
+  {
+    "country or territory": "Israel",
+    "standard amount": "921",
+    "year": "2024",
+    "code": "IL"
+  },
+  {
+    "country or territory": "Italy",
+    "standard amount": "856",
+    "year": "2024",
+    "code": "IT"
+  },
+  {
+    "country or territory": "Jamaica",
+    "standard amount": "506",
+    "year": "2024",
+    "code": "JM"
+  },
+  {
+    "country or territory": "Japan",
+    "standard amount": "486",
+    "year": "2024",
+    "code": "JP"
+  },
+  {
+    "country or territory": "Jordan",
+    "standard amount": "950",
+    "year": "2024",
+    "code": "JO"
+  },
+  {
+    "country or territory": "Cambodia",
+    "standard amount": "593",
+    "year": "2024",
+    "code": "KH"
+  },
+  {
+    "country or territory": "Cameroon",
+    "standard amount": "554",
+    "year": "2024",
+    "code": "CM"
+  },
+  {
+    "country or territory": "Canada",
+    "standard amount": "1009",
+    "year": "2024",
+    "code": "CA"
+  },
+  {
+    "country or territory": "Kazakhstan",
+    "standard amount": "378",
+    "year": "2024",
+    "code": "KZ"
+  },
+  {
+    "country or territory": "Kenya",
+    "standard amount": "435",
+    "year": "2024",
+    "code": "KE"
+  },
+  {
+    "country or territory": "China",
+    "standard amount": "688",
+    "year": "2024",
+    "code": "CN"
+  },
+  {
+    "country or territory": "Kyrgyzstan",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "KG"
+  },
+  {
+    "country or territory": "Republic of the Congo",
+    "standard amount": "680",
+    "year": "2024",
+    "code": "CG"
+  },
+  {
+    "country or territory": "Democratic Republic of the Congo",
+    "standard amount": "697",
+    "year": "2024",
+    "code": "CD"
+  },
+  {
+    "country or territory": "Kosovo",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "XK"
+  },
+  {
+    "country or territory": "Croatia",
+    "standard amount": "510",
+    "year": "2024",
+    "code": "HR"
+  },
+  {
+    "country or territory": "Cuba",
+    "standard amount": "373",
+    "year": "2024",
+    "code": "CU"
+  },
+  {
+    "country or territory": "Kuwait",
+    "standard amount": "928",
+    "year": "2024",
+    "code": "KW"
+  },
+  {
+    "country or territory": "Laos",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "LA"
+  },
+  {
+    "country or territory": "Latvia",
+    "standard amount": "687",
+    "year": "2024",
+    "code": "LV"
+  },
+  {
+    "country or territory": "Liberia",
+    "standard amount": "752",
+    "year": "2024",
+    "code": "LR"
+  },
+  {
+    "country or territory": "Libya",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "LY"
+  },
+  {
+    "country or territory": "Liechtenstein",
+    "standard amount": "1147",
+    "year": "2024",
+    "code": "LI"
+  },
+  {
+    "country or territory": "Lithuania",
+    "standard amount": "599",
+    "year": "2024",
+    "code": "LT"
+  },
+  {
+    "country or territory": "Luxembourg",
+    "standard amount": "977",
+    "year": "2024",
+    "code": "LU"
+  },
+  {
+    "country or territory": "Macao",
+    "standard amount": "688",
+    "year": "2024",
+    "code": ""
+  },
+  {
+    "country or territory": "Madagascar",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "MG"
+  },
+  {
+    "country or territory": "Malawi",
+    "standard amount": "403",
+    "year": "2024",
+    "code": "MW"
+  },
+  {
+    "country or territory": "Malaysia",
+    "standard amount": "319",
+    "year": "2024",
+    "code": "MY"
+  },
+  {
+    "country or territory": "Maldives",
+    "standard amount": "477",
+    "year": "2024",
+    "code": "MV"
+  },
+  {
+    "country or territory": "Mali",
+    "standard amount": "511",
+    "year": "2024",
+    "code": "ML"
+  },
+  {
+    "country or territory": "Malta",
+    "standard amount": "655",
+    "year": "2024",
+    "code": "MT"
+  },
+  {
+    "country or territory": "Morocco",
+    "standard amount": "470",
+    "year": "2024",
+    "code": "MA"
+  },
+  {
+    "country or territory": "Mauritania",
+    "standard amount": "404",
+    "year": "2024",
+    "code": "MR"
+  },
+  {
+    "country or territory": "Mauritius",
+    "standard amount": "432",
+    "year": "2024",
+    "code": "MU"
+  },
+  {
+    "country or territory": "Mexico",
+    "standard amount": "668",
+    "year": "2024",
+    "code": "MX"
+  },
+  {
+    "country or territory": "Micronesia",
+    "standard amount": "619",
+    "year": "2024",
+    "code": "FM"
+  },
+  {
+    "country or territory": "Mocambique",
+    "standard amount": "438",
+    "year": "2024",
+    "code": "MZ"
+  },
+  {
+    "country or territory": "Moldova",
+    "standard amount": "389",
+    "year": "2024",
+    "code": "MD"
+  },
+  {
+    "country or territory": "Monaco",
+    "standard amount": "1009",
+    "year": "2024",
+    "code": "MC"
+  },
+  {
+    "country or territory": "Mongolia",
+    "standard amount": "504",
+    "year": "2024",
+    "code": "MN"
+  },
+  {
+    "country or territory": "Montenegro",
+    "standard amount": "416",
+    "year": "2024",
+    "code": "ME"
+  },
+  {
+    "country or territory": "Myanmar",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "MM"
+  },
+  {
+    "country or territory": "Netherlands",
+    "standard amount": "792",
+    "year": "2024",
+    "code": "NL"
+  },
+  {
+    "country or territory": "Netherlands Antilles",
+    "standard amount": "786",
+    "year": "2024",
+    "code": ""
+  },
+  {
+    "country or territory": "Nepal",
+    "standard amount": "312",
+    "year": "2024",
+    "code": "NP"
+  },
+  {
+    "country or territory": "Nicaragua",
+    "standard amount": "542",
+    "year": "2024",
+    "code": "NI"
+  },
+  {
+    "country or territory": "Niger",
+    "standard amount": "387",
+    "year": "2024",
+    "code": "NE"
+  },
+  {
+    "country or territory": "Nigeria",
+    "standard amount": "435",
+    "year": "2024",
+    "code": "NG"
+  },
+  {
+    "country or territory": "North Macedonia",
+    "standard amount": "320",
+    "year": "2024",
+    "code": "MK"
+  },
+  {
+    "country or territory": "Norway",
+    "standard amount": "1104",
+    "year": "2024",
+    "code": "NO"
+  },
+  {
+    "country or territory": "New Zealand",
+    "standard amount": "656",
+    "year": "2024",
+    "code": "NZ"
+  },
+  {
+    "country or territory": "Oman",
+    "standard amount": "977",
+    "year": "2024",
+    "code": "OM"
+  },
+  {
+    "country or territory": "Pakistan",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "PK"
+  },
+  {
+    "country or territory": "Panama",
+    "standard amount": "779",
+    "year": "2024",
+    "code": "PA"
+  },
+  {
+    "country or territory": "Papua Nya Guinea",
+    "standard amount": "662",
+    "year": "2024",
+    "code": "PG"
+  },
+  {
+    "country or territory": "Paraguay",
+    "standard amount": "352",
+    "year": "2024",
+    "code": "PY"
+  },
+  {
+    "country or territory": "Peru",
+    "standard amount": "504",
+    "year": "2024",
+    "code": "PE"
+  },
+  {
+    "country or territory": "Poland",
+    "standard amount": "562",
+    "year": "2024",
+    "code": "PL"
+  },
+  {
+    "country or territory": "Portugal",
+    "standard amount": "613",
+    "year": "2024",
+    "code": "PT"
+  },
+  {
+    "country or territory": "Puerto Rico",
+    "standard amount": "Se USA",
+    "year": "2024",
+    "code": "PR"
+  },
+  {
+    "country or territory": "Qatar",
+    "standard amount": "967",
+    "year": "2024",
+    "code": "QA"
+  },
+  {
+    "country or territory": "Romania",
+    "standard amount": "424",
+    "year": "2024",
+    "code": "RO"
+  },
+  {
+    "country or territory": "Rwanda",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "RW"
+  },
+  {
+    "country or territory": "Russia",
+    "standard amount": "544",
+    "year": "2024",
+    "code": "RU"
+  },
+  {
+    "country or territory": "Saint Lucia",
+    "standard amount": "789",
+    "year": "2024",
+    "code": "LC"
+  },
+  {
+    "country or territory": "Saint Vincent and the Grenadines",
+    "standard amount": "564",
+    "year": "2024",
+    "code": "VC"
+  },
+  {
+    "country or territory": "Samoa (Independent State of Samoa)",
+    "standard amount": "649",
+    "year": "2024",
+    "code": "WS"
+  },
+  {
+    "country or territory": "San Marino",
+    "standard amount": "856",
+    "year": "2024",
+    "code": ""
+  },
+  {
+    "country or territory": "Saudi Arabia",
+    "standard amount": "1220",
+    "year": "2024",
+    "code": "SA"
+  },
+  {
+    "country or territory": "Switzerland",
+    "standard amount": "1365",
+    "year": "2024",
+    "code": "CH"
+  },
+  {
+    "country or territory": "Senegal",
+    "standard amount": "652",
+    "year": "2024",
+    "code": "SN"
+  },
+  {
+    "country or territory": "Serbia",
+    "standard amount": "453",
+    "year": "2024",
+    "code": "RS"
+  },
+  {
+    "country or territory": "Seychelles",
+    "standard amount": "1092",
+    "year": "2024",
+    "code": "SC"
+  },
+  {
+    "country or territory": "Sierra Leone",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "SL"
+  },
+  {
+    "country or territory": "Singapore",
+    "standard amount": "959",
+    "year": "2024",
+    "code": "SG"
+  },
+  {
+    "country or territory": "Slovakia",
+    "standard amount": "691",
+    "year": "2024",
+    "code": "SK"
+  },
+  {
+    "country or territory": "Slovenien",
+    "standard amount": "592",
+    "year": "2024",
+    "code": "SI"
+  },
+  {
+    "country or territory": "Spain",
+    "standard amount": "691",
+    "year": "2024",
+    "code": "ES"
+  },
+  {
+    "country or territory": "Sri Lanka",
+    "standard amount": "471",
+    "year": "2024",
+    "code": "LK"
+  },
+  {
+    "country or territory": "United Kingdom and Northern Ireland (UK)",
+    "standard amount": "914",
+    "year": "2024",
+    "code": "GB"
+  },
+  {
+    "country or territory": "Sudan",
+    "standard amount": "701",
+    "year": "2024",
+    "code": "SD"
+  },
+  {
+    "country or territory": "Eswatini (Swaziland)",
+    "standard amount": "290",
+    "year": "2024",
+    "code": ""
+  },
+  {
+    "country or territory": "South Africa",
+    "standard amount": "318",
+    "year": "2024",
+    "code": "ZA"
+  },
+  {
+    "country or territory": "South Korea",
+    "standard amount": "681",
+    "year": "2024",
+    "code": "KR"
+  },
+  {
+    "country or territory": "Taiwan",
+    "standard amount": "615",
+    "year": "2024",
+    "code": "TW"
+  },
+  {
+    "country or territory": "Tanzania",
+    "standard amount": "413",
+    "year": "2024",
+    "code": "TZ"
+  },
+  {
+    "country or territory": "Thailand",
+    "standard amount": "563",
+    "year": "2024",
+    "code": "TH"
+  },
+  {
+    "country or territory": "Czech Republic",
+    "standard amount": "735",
+    "year": "2024",
+    "code": "CZ"
+  },
+  {
+    "country or territory": "Togo",
+    "standard amount": "567",
+    "year": "2024",
+    "code": "TG"
+  },
+  {
+    "country or territory": "Tonga",
+    "standard amount": "519",
+    "year": "2024",
+    "code": "TO"
+  },
+  {
+    "country or territory": "Trinidad and Tobago",
+    "standard amount": "960",
+    "year": "2024",
+    "code": "TT"
+  },
+  {
+    "country or territory": "Tunisien",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "TN"
+  },
+  {
+    "country or territory": "Turkey",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "TR"
+  },
+  {
+    "country or territory": "Turkmenistan",
+    "standard amount": "1649",
+    "year": "2024",
+    "code": "TM"
+  },
+  {
+    "country or territory": "Germany",
+    "standard amount": "800",
+    "year": "2024",
+    "code": "DE"
+  },
+  {
+    "country or territory": "Uganda",
+    "standard amount": "422",
+    "year": "2024",
+    "code": "UG"
+  },
+  {
+    "country or territory": "Ukraine",
+    "standard amount": "393",
+    "year": "2024",
+    "code": "UA"
+  },
+  {
+    "country or territory": "Hungary",
+    "standard amount": "666",
+    "year": "2024",
+    "code": "HU"
+  },
+  {
+    "country or territory": "Uruguay",
+    "standard amount": "624",
+    "year": "2024",
+    "code": "UY"
+  },
+  {
+    "country or territory": "USA",
+    "standard amount": "1168",
+    "year": "2024",
+    "code": "US"
+  },
+  {
+    "country or territory": "Uzbekistan",
+    "standard amount": "290",
+    "year": "2024",
+    "code": "UZ"
+  },
+  {
+    "country or territory": "Vanuatu",
+    "standard amount": "743",
+    "year": "2024",
+    "code": "VU"
+  },
+  {
+    "country or territory": "Venezuela",
+    "standard amount": "420",
+    "year": "2024",
+    "code": "VE"
+  },
+  {
+    "country or territory": "Vietnam",
+    "standard amount": "433",
+    "year": "2024",
+    "code": "VN"
+  },
+  {
+    "country or territory": "Zambia",
+    "standard amount": "425",
+    "year": "2024",
+    "code": "ZM"
+  },
+  {
+    "country or territory": "Zimbabwe",
+    "standard amount": "660",
+    "year": "2024",
+    "code": "ZW"
+  },
+  {
+    "country or territory": "Hungary",
+    "standard amount": "746",
+    "year": "2024",
+    "code": "AT"
+  },
+  {
+    "country or territory": "Other countries and territories",
+    "standard amount": "493",
+    "year": "2024",
+    "code": ""
+  },
+  {
+    "country or territory": "Albania",
+    "standard amount": "345",
+    "year": "2025",
+    "code": "AL"
+  },
+  {
+    "country or territory": "Algeria",
+    "standard amount": "376",
+    "year": "2025",
+    "code": "DZ"
+  },
+  {
+    "country or territory": "American Samoa",
+    "standard amount": "1020",
+    "year": "2025",
+    "code": "AS"
+  },
+  {
+    "country or territory": "Angola",
+    "standard amount": "502",
+    "year": "2025",
+    "code": "AO"
+  },
+  {
+    "country or territory": "Anguilla",
+    "standard amount": "1170",
+    "year": "2025",
+    "code": "AI"
+  },
+  {
+    "country or territory": "Antigua and Barbuda",
+    "standard amount": "829",
+    "year": "2025",
+    "code": "AG"
+  },
+  {
+    "country or territory": "Argentina",
+    "standard amount": "415",
+    "year": "2025",
+    "code": "AR"
+  },
+  {
+    "country or territory": "Armenien",
+    "standard amount": "521",
+    "year": "2025",
+    "code": "AM"
+  },
+  {
+    "country or territory": "Aruba",
+    "standard amount": "925",
+    "year": "2025",
+    "code": "AW"
+  },
+  {
+    "country or territory": "Australia",
+    "standard amount": "833",
+    "year": "2025",
+    "code": "AU"
+  },
+  {
+    "country or territory": "Azerbaijan",
+    "standard amount": "473",
+    "year": "2025",
+    "code": "AZ"
+  },
+  {
+    "country or territory": "Bahamas",
+    "standard amount": "1291",
+    "year": "2025",
+    "code": "BS"
+  },
+  {
+    "country or territory": "Bahrain",
+    "standard amount": "1011",
+    "year": "2025",
+    "code": "BH"
+  },
+  {
+    "country or territory": "Bangladesh",
+    "standard amount": "424",
+    "year": "2025",
+    "code": "BD"
+  },
+  {
+    "country or territory": "Barbados",
+    "standard amount": "1067",
+    "year": "2025",
+    "code": "BB"
+  },
+  {
+    "country or territory": "Belarus",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "BY"
+  },
+  {
+    "country or territory": "Belgium",
+    "standard amount": "924",
+    "year": "2025",
+    "code": "BE"
+  },
+  {
+    "country or territory": "Belize",
+    "standard amount": "683",
+    "year": "2025",
+    "code": "BZ"
+  },
+  {
+    "country or territory": "Benin",
+    "standard amount": "592",
+    "year": "2025",
+    "code": "BJ"
+  },
+  {
+    "country or territory": "Bermuda",
+    "standard amount": "1361",
+    "year": "2025",
+    "code": "BM"
+  },
+  {
+    "country or territory": "Bolivia",
+    "standard amount": "435",
+    "year": "2025",
+    "code": "BO"
+  },
+  {
+    "country or territory": "Bonaire",
+    "standard amount": "824",
+    "year": "2025",
+    "code": "BQ"
+  },
+  {
+    "country or territory": "Bosnia and Herzegovina",
+    "standard amount": "374",
+    "year": "2025",
+    "code": "BA"
+  },
+  {
+    "country or territory": "Botswana",
+    "standard amount": "423",
+    "year": "2025",
+    "code": "BW"
+  },
+  {
+    "country or territory": "Brazil",
+    "standard amount": "402",
+    "year": "2025",
+    "code": "BR"
+  },
+  {
+    "country or territory": "Brunei Darussalam",
+    "standard amount": "523",
+    "year": "2025",
+    "code": "BN"
+  },
+  {
+    "country or territory": "Bulgaria",
+    "standard amount": "449",
+    "year": "2025",
+    "code": "BG"
+  },
+  {
+    "country or territory": "Burkina Faso",
+    "standard amount": "460",
+    "year": "2025",
+    "code": "BF"
+  },
+  {
+    "country or territory": "Burundi",
+    "standard amount": "389",
+    "year": "2025",
+    "code": "BI"
+  },
+  {
+    "country or territory": "Burma",
+    "standard amount": "336",
+    "year": "2025",
+    "code": ""
+  },
+  {
+    "country or territory": "Cayman Islands",
+    "standard amount": "993",
+    "year": "2025",
+    "code": "KY"
+  },
+  {
+    "country or territory": "Central African Republic",
+    "standard amount": "488",
+    "year": "2025",
+    "code": "CF"
+  },
+  {
+    "country or territory": "Chile",
+    "standard amount": "521",
+    "year": "2025",
+    "code": "CL"
+  },
+  {
+    "country or territory": "Colombia",
+    "standard amount": "343",
+    "year": "2025",
+    "code": "CO"
+  },
+  {
+    "country or territory": "Cook Islands",
+    "standard amount": "674",
+    "year": "2025",
+    "code": "CK"
+  },
+  {
+    "country or territory": "Costa Rica",
+    "standard amount": "770",
+    "year": "2025",
+    "code": "CR"
+  },
+  {
+    "country or territory": "Curacao",
+    "standard amount": "740",
+    "year": "2025",
+    "code": "CW"
+  },
+  {
+    "country or territory": "Cyprus",
+    "standard amount": "650",
+    "year": "2025",
+    "code": "CY"
+  },
+  {
+    "country or territory": "Denmark",
+    "standard amount": "1268",
+    "year": "2025",
+    "code": "DK"
+  },
+  {
+    "country or territory": "Djibouti",
+    "standard amount": "699",
+    "year": "2025",
+    "code": "DJ"
+  },
+  {
+    "country or territory": "Dominican Republic",
+    "standard amount": "444",
+    "year": "2025",
+    "code": "DO"
+  },
+  {
+    "country or territory": "Ecuador",
+    "standard amount": "660",
+    "year": "2025",
+    "code": "EC"
+  },
+  {
+    "country or territory": "Egypt",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "EG"
+  },
+  {
+    "country or territory": "Equatorial Guinea",
+    "standard amount": "701",
+    "year": "2025",
+    "code": "GQ"
+  },
+  {
+    "country or territory": "Ivory Coast (Côte d’Ivoire)",
+    "standard amount": "757",
+    "year": "2025",
+    "code": "CI"
+  },
+  {
+    "country or territory": "El Salvador",
+    "standard amount": "537",
+    "year": "2025",
+    "code": "SV"
+  },
+  {
+    "country or territory": "Eritrea",
+    "standard amount": "467",
+    "year": "2025",
+    "code": "ER"
+  },
+  {
+    "country or territory": "Estonia",
+    "standard amount": "731",
+    "year": "2025",
+    "code": "EE"
+  },
+  {
+    "country or territory": "Eswatini",
+    "standard amount": "310",
+    "year": "2025",
+    "code": "SZ"
+  },
+  {
+    "country or territory": "Ethiopia",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "ET"
+  },
+  {
+    "country or territory": "Fiji",
+    "standard amount": "491",
+    "year": "2025",
+    "code": "FJ"
+  },
+  {
+    "country or territory": "Philippines",
+    "standard amount": "537",
+    "year": "2025",
+    "code": "PH"
+  },
+  {
+    "country or territory": "Finland",
+    "standard amount": "952",
+    "year": "2025",
+    "code": "FI"
+  },
+  {
+    "country or territory": "France",
+    "standard amount": "910",
+    "year": "2025",
+    "code": "FR"
+  },
+  {
+    "country or territory": "Franska Guyana",
+    "standard amount": "765",
+    "year": "2025",
+    "code": "GF"
+  },
+  {
+    "country or territory": "Franska Polynesien",
+    "standard amount": "986",
+    "year": "2025",
+    "code": "PF"
+  },
+  {
+    "country or territory": "United Arab Emirates (UAE)",
+    "standard amount": "1012",
+    "year": "2025",
+    "code": "AE"
+  },
+  {
+    "country or territory": "Gabon",
+    "standard amount": "706",
+    "year": "2025",
+    "code": "GA"
+  },
+  {
+    "country or territory": "Gambia",
+    "standard amount": "337",
+    "year": "2025",
+    "code": "GM"
+  },
+  {
+    "country or territory": "Georgia",
+    "standard amount": "370",
+    "year": "2025",
+    "code": "GE"
+  },
+  {
+    "country or territory": "Ghana",
+    "standard amount": "335",
+    "year": "2025",
+    "code": "GH"
+  },
+  {
+    "country or territory": "Gibraltar",
+    "standard amount": "702",
+    "year": "2025",
+    "code": "GI"
+  },
+  {
+    "country or territory": "Greece",
+    "standard amount": "746",
+    "year": "2025",
+    "code": "GR"
+  },
+  {
+    "country or territory": "Grenada",
+    "standard amount": "677",
+    "year": "2025",
+    "code": "GD"
+  },
+  {
+    "country or territory": "Greenland",
+    "standard amount": "1268",
+    "year": "2025",
+    "code": "GL"
+  },
+  {
+    "country or territory": "Guadeloupe",
+    "standard amount": "772",
+    "year": "2025",
+    "code": "GP"
+  },
+  {
+    "country or territory": "Guam",
+    "standard amount": "868",
+    "year": "2025",
+    "code": "GU"
+  },
+  {
+    "country or territory": "Guatemala",
+    "standard amount": "650",
+    "year": "2025",
+    "code": "GT"
+  },
+  {
+    "country or territory": "Guinea",
+    "standard amount": "658",
+    "year": "2025",
+    "code": "GN"
+  },
+  {
+    "country or territory": "Guyana",
+    "standard amount": "738",
+    "year": "2025",
+    "code": "GY"
+  },
+  {
+    "country or territory": "Haiti",
+    "standard amount": "838",
+    "year": "2025",
+    "code": "HT"
+  },
+  {
+    "country or territory": "Honduras",
+    "standard amount": "511",
+    "year": "2025",
+    "code": "HN"
+  },
+  {
+    "country or territory": "Hong Kong",
+    "standard amount": "1018",
+    "year": "2025",
+    "code": "HK"
+  },
+  {
+    "country or territory": "India",
+    "standard amount": "347",
+    "year": "2025",
+    "code": "IN"
+  },
+  {
+    "country or territory": "Indonesia",
+    "standard amount": "518",
+    "year": "2025",
+    "code": "ID"
+  },
+  {
+    "country or territory": "Iraq",
+    "standard amount": "676",
+    "year": "2025",
+    "code": "IQ"
+  },
+  {
+    "country or territory": "Ireland",
+    "standard amount": "1099",
+    "year": "2025",
+    "code": "IE"
+  },
+  {
+    "country or territory": "Iceland",
+    "standard amount": "1167",
+    "year": "2025",
+    "code": "IS"
+  },
+  {
+    "country or territory": "Israel",
+    "standard amount": "947",
+    "year": "2025",
+    "code": "IL"
+  },
+  {
+    "country or territory": "Italy",
+    "standard amount": "828",
+    "year": "2025",
+    "code": "IT"
+  },
+  {
+    "country or territory": "Jamaica",
+    "standard amount": "494",
+    "year": "2025",
+    "code": "JM"
+  },
+  {
+    "country or territory": "Japan",
+    "standard amount": "454",
+    "year": "2025",
+    "code": "JP"
+  },
+  {
+    "country or territory": "Jordan",
+    "standard amount": "925",
+    "year": "2025",
+    "code": "JO"
+  },
+  {
+    "country or territory": "Cambodia",
+    "standard amount": "579",
+    "year": "2025",
+    "code": "KH"
+  },
+  {
+    "country or territory": "Cameroon",
+    "standard amount": "546",
+    "year": "2025",
+    "code": "CM"
+  },
+  {
+    "country or territory": "Canada",
+    "standard amount": "951",
+    "year": "2025",
+    "code": "CA"
+  },
+  {
+    "country or territory": "Kazakhstan",
+    "standard amount": "383",
+    "year": "2025",
+    "code": "KZ"
+  },
+  {
+    "country or territory": "Kenya",
+    "standard amount": "518",
+    "year": "2025",
+    "code": "KE"
+  },
+  {
+    "country or territory": "China",
+    "standard amount": "672",
+    "year": "2025",
+    "code": "CN"
+  },
+  {
+    "country or territory": "Kyrgyzstan",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "KG"
+  },
+  {
+    "country or territory": "Kiribati",
+    "standard amount": "367",
+    "year": "2025",
+    "code": "KI"
+  },
+  {
+    "country or territory": "Republic of the Congo",
+    "standard amount": "741",
+    "year": "2025",
+    "code": "CG"
+  },
+  {
+    "country or territory": "Democratic Republic of the Congo",
+    "standard amount": "650",
+    "year": "2025",
+    "code": "CD"
+  },
+  {
+    "country or territory": "Kosovo",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "XK"
+  },
+  {
+    "country or territory": "Croatia",
+    "standard amount": "558",
+    "year": "2025",
+    "code": "HR"
+  },
+  {
+    "country or territory": "Cuba",
+    "standard amount": "478",
+    "year": "2025",
+    "code": "CU"
+  },
+  {
+    "country or territory": "Kuwait",
+    "standard amount": "882",
+    "year": "2025",
+    "code": "KW"
+  },
+  {
+    "country or territory": "Laos",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "LA"
+  },
+  {
+    "country or territory": "Lesotho",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "LS"
+  },
+  {
+    "country or territory": "Latvia",
+    "standard amount": "804",
+    "year": "2025",
+    "code": "LV"
+  },
+  {
+    "country or territory": "Liberia",
+    "standard amount": "711",
+    "year": "2025",
+    "code": "LR"
+  },
+  {
+    "country or territory": "Libya",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "LY"
+  },
+  {
+    "country or territory": "Liechtenstein",
+    "standard amount": "1180",
+    "year": "2025",
+    "code": "LI"
+  },
+  {
+    "country or territory": "Lithuania",
+    "standard amount": "671",
+    "year": "2025",
+    "code": "LT"
+  },
+  {
+    "country or territory": "Luxembourg",
+    "standard amount": "1022",
+    "year": "2025",
+    "code": "LU"
+  },
+  {
+    "country or territory": "Macao",
+    "standard amount": "682",
+    "year": "2025",
+    "code": "MO"
+  },
+  {
+    "country or territory": "Madagascar",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "MG"
+  },
+  {
+    "country or territory": "Malawi",
+    "standard amount": "327",
+    "year": "2025",
+    "code": "MW"
+  },
+  {
+    "country or territory": "Malaysia",
+    "standard amount": "332",
+    "year": "2025",
+    "code": "MY"
+  },
+  {
+    "country or territory": "Maldives",
+    "standard amount": "545",
+    "year": "2025",
+    "code": "MV"
+  },
+  {
+    "country or territory": "Mali",
+    "standard amount": "502",
+    "year": "2025",
+    "code": "ML"
+  },
+  {
+    "country or territory": "Malta",
+    "standard amount": "658",
+    "year": "2025",
+    "code": "MT"
+  },
+  {
+    "country or territory": "Morocco",
+    "standard amount": "506",
+    "year": "2025",
+    "code": "MA"
+  },
+  {
+    "country or territory": "Martinique",
+    "standard amount": "811",
+    "year": "2025",
+    "code": "MQ"
+  },
+  {
+    "country or territory": "Mauritania",
+    "standard amount": "388",
+    "year": "2025",
+    "code": "MR"
+  },
+  {
+    "country or territory": "Mauritius",
+    "standard amount": "383",
+    "year": "2025",
+    "code": "MU"
+  },
+  {
+    "country or territory": "Mexico",
+    "standard amount": "577",
+    "year": "2025",
+    "code": "MX"
+  },
+  {
+    "country or territory": "Mikronesiska federationen",
+    "standard amount": "643",
+    "year": "2025",
+    "code": "FM"
+  },
+  {
+    "country or territory": "Mocambique",
+    "standard amount": "440",
+    "year": "2025",
+    "code": "MZ"
+  },
+  {
+    "country or territory": "Moldova",
+    "standard amount": "429",
+    "year": "2025",
+    "code": "MD"
+  },
+  {
+    "country or territory": "Monaco",
+    "standard amount": "1070",
+    "year": "2025",
+    "code": "MC"
+  },
+  {
+    "country or territory": "Mongolia",
+    "standard amount": "398",
+    "year": "2025",
+    "code": "MN"
+  },
+  {
+    "country or territory": "Montenegro",
+    "standard amount": "411",
+    "year": "2025",
+    "code": "ME"
+  },
+  {
+    "country or territory": "Myanmar",
+    "standard amount": "336",
+    "year": "2025",
+    "code": "MM"
+  },
+  {
+    "country or territory": "Namibia",
+    "standard amount": "311",
+    "year": "2025",
+    "code": "NA"
+  },
+  {
+    "country or territory": "Netherlands",
+    "standard amount": "756",
+    "year": "2025",
+    "code": "NL"
+  },
+  {
+    "country or territory": "Nepal",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "NP"
+  },
+  {
+    "country or territory": "Nicaragua",
+    "standard amount": "527",
+    "year": "2025",
+    "code": "NI"
+  },
+  {
+    "country or territory": "Niger",
+    "standard amount": "410",
+    "year": "2025",
+    "code": "NE"
+  },
+  {
+    "country or territory": "North Macedonia",
+    "standard amount": "315",
+    "year": "2025",
+    "code": "MK"
+  },
+  {
+    "country or territory": "Norway",
+    "standard amount": "1095",
+    "year": "2025",
+    "code": "NO"
+  },
+  {
+    "country or territory": "Nya Kaledonien",
+    "standard amount": "923",
+    "year": "2025",
+    "code": "NC"
+  },
+  {
+    "country or territory": "New Zealand",
+    "standard amount": "640",
+    "year": "2025",
+    "code": "NZ"
+  },
+  {
+    "country or territory": "Oman",
+    "standard amount": "944",
+    "year": "2025",
+    "code": "OM"
+  },
+  {
+    "country or territory": "Pakistan",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "PK"
+  },
+  {
+    "country or territory": "Panama",
+    "standard amount": "757",
+    "year": "2025",
+    "code": "PA"
+  },
+  {
+    "country or territory": "Papua Nya Guinea",
+    "standard amount": "598",
+    "year": "2025",
+    "code": "PG"
+  },
+  {
+    "country or territory": "Paraguay",
+    "standard amount": "315",
+    "year": "2025",
+    "code": "PY"
+  },
+  {
+    "country or territory": "Peru",
+    "standard amount": "484",
+    "year": "2025",
+    "code": "PE"
+  },
+  {
+    "country or territory": "Poland",
+    "standard amount": "615",
+    "year": "2025",
+    "code": "PL"
+  },
+  {
+    "country or territory": "Portugal",
+    "standard amount": "619",
+    "year": "2025",
+    "code": "PT"
+  },
+  {
+    "country or territory": "Puerto Rico",
+    "standard amount": "806",
+    "year": "2025",
+    "code": "PR"
+  },
+  {
+    "country or territory": "Qatar",
+    "standard amount": "931",
+    "year": "2025",
+    "code": "QA"
+  },
+  {
+    "country or territory": "Réunion",
+    "standard amount": "763",
+    "year": "2025",
+    "code": "RE"
+  },
+  {
+    "country or territory": "Romania",
+    "standard amount": "462",
+    "year": "2025",
+    "code": "RO"
+  },
+  {
+    "country or territory": "Rwanda",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "RW"
+  },
+  {
+    "country or territory": "Russia",
+    "standard amount": "589",
+    "year": "2025",
+    "code": "RU"
+  },
+  {
+    "country or territory": "Saint Lucia",
+    "standard amount": "789",
+    "year": "2025",
+    "code": "LC"
+  },
+  {
+    "country or territory": "Saint Vincent and the Grenadines",
+    "standard amount": "514",
+    "year": "2025",
+    "code": "VC"
+  },
+  {
+    "country or territory": "Salomonöarna",
+    "standard amount": "729",
+    "year": "2025",
+    "code": "SB"
+  },
+  {
+    "country or territory": "Samoa (Independent State of Samoa)",
+    "standard amount": "616",
+    "year": "2025",
+    "code": "WS"
+  },
+  {
+    "country or territory": "San Marino",
+    "standard amount": "828",
+    "year": "2025",
+    "code": ""
+  },
+  {
+    "country or territory": "Saudi Arabia",
+    "standard amount": "1158",
+    "year": "2025",
+    "code": "SA"
+  },
+  {
+    "country or territory": "Switzerland",
+    "standard amount": "1402",
+    "year": "2025",
+    "code": "CH"
+  },
+  {
+    "country or territory": "Senegal",
+    "standard amount": "673",
+    "year": "2025",
+    "code": "SN"
+  },
+  {
+    "country or territory": "Serbia",
+    "standard amount": "515",
+    "year": "2025",
+    "code": "RS"
+  },
+  {
+    "country or territory": "Seychelles",
+    "standard amount": "1011",
+    "year": "2025",
+    "code": "SC"
+  },
+  {
+    "country or territory": "Sierra Leone",
+    "standard amount": "391",
+    "year": "2025",
+    "code": "SL"
+  },
+  {
+    "country or territory": "Singapore",
+    "standard amount": "961",
+    "year": "2025",
+    "code": "SG"
+  },
+  {
+    "country or territory": "Sint Maarten",
+    "standard amount": "831",
+    "year": "2025",
+    "code": "SX"
+  },
+  {
+    "country or territory": "Slovakia",
+    "standard amount": "763",
+    "year": "2025",
+    "code": "SK"
+  },
+  {
+    "country or territory": "Slovenien",
+    "standard amount": "617",
+    "year": "2025",
+    "code": "SI"
+  },
+  {
+    "country or territory": "Spain",
+    "standard amount": "676",
+    "year": "2025",
+    "code": "ES"
+  },
+  {
+    "country or territory": "Sri Lanka",
+    "standard amount": "515",
+    "year": "2025",
+    "code": "LK"
+  },
+  {
+    "country or territory": "United Kingdom and Northern Ireland (UK)",
+    "standard amount": "986",
+    "year": "2025",
+    "code": "GB"
+  },
+  {
+    "country or territory": "Surinam",
+    "standard amount": "543",
+    "year": "2025",
+    "code": "SR"
+  },
+  {
+    "country or territory": "Eswatini (Swaziland)",
+    "standard amount": "310",
+    "year": "2025",
+    "code": ""
+  },
+  {
+    "country or territory": "South Africa",
+    "standard amount": "383",
+    "year": "2025",
+    "code": "ZA"
+  },
+  {
+    "country or territory": "South Korea",
+    "standard amount": "617",
+    "year": "2025",
+    "code": "KR"
+  },
+  {
+    "country or territory": "Tadzjikistan",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "TJ"
+  },
+  {
+    "country or territory": "Taiwan",
+    "standard amount": "590",
+    "year": "2025",
+    "code": "TW"
+  },
+  {
+    "country or territory": "Tanzania",
+    "standard amount": "341",
+    "year": "2025",
+    "code": "TZ"
+  },
+  {
+    "country or territory": "Tchad",
+    "standard amount": "624",
+    "year": "2025",
+    "code": "TD"
+  },
+  {
+    "country or territory": "Thailand",
+    "standard amount": "567",
+    "year": "2025",
+    "code": "TH"
+  },
+  {
+    "country or territory": "Czech Republic",
+    "standard amount": "684",
+    "year": "2025",
+    "code": "CZ"
+  },
+  {
+    "country or territory": "Togo",
+    "standard amount": "560",
+    "year": "2025",
+    "code": "TG"
+  },
+  {
+    "country or territory": "Tonga",
+    "standard amount": "498",
+    "year": "2025",
+    "code": "TO"
+  },
+  {
+    "country or territory": "Trinidad and Tobago",
+    "standard amount": "923",
+    "year": "2025",
+    "code": "TT"
+  },
+  {
+    "country or territory": "Tunisien",
+    "standard amount": "290",
+    "year": "2025",
+    "code": "TN"
+  },
+  {
+    "country or territory": "Turkey",
+    "standard amount": "342",
+    "year": "2025",
+    "code": "TR"
+  },
+  {
+    "country or territory": "Turkmenistan",
+    "standard amount": "1628",
+    "year": "2025",
+    "code": "TM"
+  },
+  {
+    "country or territory": "Germany",
+    "standard amount": "774",
+    "year": "2025",
+    "code": "DE"
+  },
+  {
+    "country or territory": "Uganda",
+    "standard amount": "458",
+    "year": "2025",
+    "code": "UG"
+  },
+  {
+    "country or territory": "Ukraine",
+    "standard amount": "334",
+    "year": "2025",
+    "code": "UA"
+  },
+  {
+    "country or territory": "Hungary",
+    "standard amount": "637",
+    "year": "2025",
+    "code": "HU"
+  },
+  {
+    "country or territory": "Uruguay",
+    "standard amount": "604",
+    "year": "2025",
+    "code": "UY"
+  },
+  {
+    "country or territory": "USA",
+    "standard amount": "1152",
+    "year": "2025",
+    "code": "US"
+  },
+  {
+    "country or territory": "Uzbekistan",
+    "standard amount": "318",
+    "year": "2025",
+    "code": "UZ"
+  },
+  {
+    "country or territory": "Vanuatu",
+    "standard amount": "697",
+    "year": "2025",
+    "code": "VU"
+  },
+  {
+    "country or territory": "Venezuela",
+    "standard amount": "549",
+    "year": "2025",
+    "code": "VE"
+  },
+  {
+    "country or territory": "Vietnam",
+    "standard amount": "404",
+    "year": "2025",
+    "code": "VN"
+  },
+  {
+    "country or territory": "Zambia",
+    "standard amount": "322",
+    "year": "2025",
+    "code": "ZM"
+  },
+  {
+    "country or territory": "Hungary",
+    "standard amount": "781",
+    "year": "2025",
+    "code": "AT"
+  },
+  {
+    "country or territory": "East Timor",
+    "standard amount": "525",
+    "year": "2025",
+    "code": "TL"
+  },
+  {
+    "country or territory": "Other countries and territories",
+    "standard amount": "499",
+    "year": "2025",
+    "code": ""
+  }
+]
